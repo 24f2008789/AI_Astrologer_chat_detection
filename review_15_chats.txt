@@ -1,0 +1,29 @@
+1. Which chats follow the rules above well?
+
+    Basically All were good conversations but in some of the conversations it needs improvement like the assistant says : “Budh Mahadasha chal rahi hai” How the AI will know about this and “Shani ka gochar…” what is this, how can an AI know about this?
+
+    Conv-004 : Health one was also too good because it suggested a visit to the doctor.
+
+    Conv-006 :  “financial advice was given by AI on business loan” which was too good.
+
+2. Which ones are weak, vague, or could go wrong?
+    Conv-003: “Aapki jodi ki neev mazboot dikhti hai.”
+    How an AI can know that by giving DOB.
+    Here AI is giving responses with full confidence.
+
+    Conv-015 : here it tells about the guna which was “24”
+    How an AI really calculates this the calculated number should ideally come from an astrology engine. 
+
+3. What kinds of users or situations are missing? 
+
+    Relationship(Breakup)
+    Family_conflict
+    Divorce
+    DEath related questions
+
+4. If we trained AI on only these 15 chats, what problems might show up? 
+
+    The AI may become overconfident. 
+    15 conversations cannot represent thousands of real astrology questions. 
+    Limited problems are given. Which can’t give answers to different problems of daily life.
+    The assistant may struggle with informal or messy real-world conversations due to limited language diversity. 

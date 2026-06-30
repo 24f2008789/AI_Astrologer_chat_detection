@@ -1,0 +1,5 @@
+python checker.py --input datasets.jsonl --output-dir out  (for checker.py)
+
+python generator.py --topics topics.txt --n 10 --output output_generated.jsonl (for generator.py)
+
+python quality_checker.py --questions output_generated.jsonl --output results   (for queality_checker.py)
